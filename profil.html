@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil - Reminder Tugas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <script src="theme.js" defer></script>
+</head>
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <img src="https://i.imgur.com/8f2e2eC.png" alt="Logo" class="logo">
+                <h3>Reminder Tugas</h3>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="home.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="form-tugas.html"><i class="fas fa-plus-square"></i> Tambah Tugas</a></li>
+                    <li class="active"><a href="profil.html"><i class="fas fa-user-circle"></i> Profil</a></li>
+                    <li><a href="login.html" id="logout-btn-sidebar"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="main-header">
+                <h2>Profil Pengguna</h2>
+            </header>
+
+            <section class="profile-card">
+                <img src="https://i.imgur.com/gEKs50s.png" alt="Avatar Pengguna" id="profile-avatar">
+                
+                <div id="view-mode">
+                    <h3 id="profile-name">Nama Pengguna</h3>
+                    <p id="profile-email">email@pengguna.com</p>
+                    <p id="profile-university">Universitas ABC</p>
+                </div>
+
+                <div id="edit-mode" class="hidden">
+                    <input type="text" id="edit-name" class="edit-field" placeholder="Nama Lengkap">
+                    <input type="email" id="edit-email" class="edit-field" placeholder="Email">
+                    <input type="text" id="edit-university" class="edit-field" placeholder="Universitas">
+                </div>
+                
+                <div class="profile-options">
+                    <button class="action-btn edit-profile-btn" id="edit-btn"><i class="fas fa-pencil-alt"></i> Edit Profil</button>
+                    <button class="action-btn logout-btn" id="logout-btn"><i class="fas fa-sign-out-alt"></i> Logout</button>
+                </div>
+
+                <div class="theme-switcher">
+                    <label for="theme-select">Tema Aplikasi:</label>
+                    <select id="theme-select">
+                        <option value="light">Putih</option>
+                        <option value="dark">Hitam</option>
+                    </select>
+                </div>
+
+                <div class="profile-actions hidden" id="edit-actions">
+                    <button class="action-btn cancel-btn" id="cancel-btn">Batal</button>
+                    <button class="action-btn add-btn" id="save-btn">Simpan</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="profil.js"></script>
+</body>
+</html>

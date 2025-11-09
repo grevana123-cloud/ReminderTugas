@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Reminder Tugas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <img src="https://i.imgur.com/8f2e2eC.png" alt="Logo" class="logo">
+                <h3>Reminder Tugas</h3>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="active"><a href="home.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="form-tugas.html"><i class="fas fa-plus-square"></i> Tambah Tugas</a></li>
+                    <a href="profil.html"><i class="fas fa-user-circle"></i> Profil</a>
+                    <li><a href="login.html"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="main-header">
+                <h2>Dashboard Tugas</h2>
+            </header>
+
+            <section class="task-toolbar">
+                <div class="toolbar-left">
+                    <h3>Daftar Tugas Saya</h3>
+                    <div class="filter-options">
+                        <strong>Filter:</strong>
+                        <label><input type="radio" name="filter" value="semua" checked> Semua</label>
+                        <label><input type="radio" name="filter" value="selesai"> Selesai</label>
+                        <label><input type="radio" name="filter" value="belum"> Belum Selesai</label>
+                    </div>
+                </div>
+                <div class="toolbar-right">
+                    <div class="search-wrapper">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="search-input" placeholder="Cari tugas...">
+                    </div>
+                    <button class="action-btn add-btn"><i class="fas fa-plus"></i> Tambah</button>
+                    <a href="notifikasi.html" class="notification-icon">
+                    <i class="fas fa-bell"></i>
+                    <span class="notification-badge"></span>
+                </a>
+                </div>
+            </section>
+
+            <section class="task-list">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Status</th>
+                            <th>Judul Tugas</th>
+                            <th>Mata Kuliah</th>
+                            <th>Deadline</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody id="task-table-body">
+                        </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+
+    <script src="home.js"></script>
+</body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Reminder Tugas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    
+    <script src="theme.js" defer></script>
+</head>
+</html>
